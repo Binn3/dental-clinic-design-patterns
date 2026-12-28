@@ -1,0 +1,6 @@
+/workspaces/dental-clinic-design-patterns/src/main/java/br/com/dentalclinic/Main.java
+/workspaces/dental-clinic-design-patterns/src/main/java/br/com/dentalclinic/facade/ClinicFacade.java
+/workspaces/dental-clinic-design-patterns/src/main/java/br/com/dentalclinic/singleton/ClinicConfig.java
+/workspaces/dental-clinic-design-patterns/src/main/java/br/com/dentalclinic/strategy/CreditCardPayment.java
+/workspaces/dental-clinic-design-patterns/src/main/java/br/com/dentalclinic/strategy/PaymentStrategy.java
+/workspaces/dental-clinic-design-patterns/src/main/java/br/com/dentalclinic/strategy/PixPayment.java

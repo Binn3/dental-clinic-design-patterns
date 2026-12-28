@@ -1,0 +1,6 @@
+br/com/dentalclinic/strategy/PaymentStrategy.class
+br/com/dentalclinic/singleton/ClinicConfig.class
+br/com/dentalclinic/strategy/PixPayment.class
+br/com/dentalclinic/strategy/CreditCardPayment.class
+br/com/dentalclinic/Main.class
+br/com/dentalclinic/facade/ClinicFacade.class
